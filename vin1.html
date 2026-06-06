@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHFEST // Innovation Redefined</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="web.css">
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+          "gsap": "https://unpkg.com/gsap@3.12.5/index.js",
+          "gsap/ScrollTrigger": "https://unpkg.com/gsap@3.12.5/ScrollTrigger.js"
+        }
+      }
+    </script>
+</head>
+
+<body>
+    <canvas id="webgl-canvas"></canvas>
+
+    <main class="scroll-container">
+        <section class="panel hero" id="section-hero">
+            <div class="content-block">
+                <h2 class="subtitle">01 / WELCOME</h2>
+                <h1 class="title">TECHFEST<br>2026</h1>
+                <p class="desc">A continuous journey into the architecture of tomorrow. Scroll to explore the data
+                    frontier.</p>
+                <div class="scroll-indicator">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow">↓</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel about" id="section-about">
+            <div class="content-block right-aligned">
+                <h2 class="subtitle">02 / ABOUT</h2>
+                <h1 class="title">THE DATA<br>NEXUS</h1>
+                <p class="desc">We bring together the brightest minds to interact, build, and disrupt. Our
+                    multi-disciplinary approach breaks the boundaries of traditional hackathons.</p>
+            </div>
+        </section>
+
+        <section class="panel events" id="section-events">
+            <div class="content-block">
+                <h2 class="subtitle">03 / MODULES</h2>
+                <h1 class="title">DYNAMIC<br>EVENTS</h1>
+                <p class="desc">From algorithmic trading to hardware robotics, engage in 72 hours of non-stop
+                    innovation.</p>
+                <div class="event-cards">
+                    <div class="card" data-hover-target="cube">
+                        <h3>AI & ML</h3>
+                        <p>Predictive modeling</p>
+                    </div>
+                    <div class="card" data-hover-target="sphere">
+                        <h3>WEB3</h3>
+                        <p>Decentralized systems</p>
+                    </div>
+                    <div class="card" data-hover-target="pyramid" onclick="window.location.href='robotics.html'">
+                        <h3>ROBOTICS</h3>
+                        <p>Kinematic automation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel register" id="section-register">
+            <div class="content-block center-aligned">
+                <h2 class="subtitle">04 / INITIATE</h2>
+                <h1 class="title">SECURE YOUR<br>NODE</h1>
+                <p class="desc">Registration closes soon. Prepare to integrate.</p>
+                <button class="primary-btn">APPLY NOW</button>
+            </div>
+        </section>
+        <div
+            style="text-align: center; padding: 2rem; color: var(--text-secondary); background: rgba(15,15,20,0.8); backdrop-filter: blur(10px); position: relative; z-index: 10;">
+            Developed by Vineet Gautam
+        </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

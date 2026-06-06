@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROBOTICS // Techfest 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="web.css">
+
+  <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+          "gsap": "https://unpkg.com/gsap@3.12.5/index.js"
+        }
+      }
+    </script>
+</head>
+
+<body class="robotics-page">
+  <canvas id="robotics-canvas"></canvas>
+
+  <div class="ui-overlay">
+    <a href="vin1.html" class="back-btn">← BACK TO TERMINAL</a>
+
+    <div class="info-panel glass-panel">
+      <h2 class="subtitle">MODULE 03</h2>
+      <h1 class="title">KINEMATIC<br>ROBOTICS</h1>
+      <p class="desc instruction">Drag to rotate the model. Click highlighted components to view specifications.</p>
+
+      <div id="part-details" class="part-details hidden">
+        <h3 id="part-name">PART NAME</h3>
+        <p id="part-desc">Part description goes here.</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="robotics.js"></script>
+</body>
+
+</html>
